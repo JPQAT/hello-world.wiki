@@ -9,6 +9,6 @@ Testing out the idea of using a GiTHub Wiki.
 
 # Templates
 ## UAT Test Strategy 
-
+[UAT Plan template](https://github.com/JPQAT/hello-world/blob/master/TEM-004%20UAT%20Test%20Completion%20Report%20Approved.doc)
 
 
