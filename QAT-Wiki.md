@@ -7,5 +7,8 @@ Testing out the idea of using a GiTHub Wiki.
 + Environments
 + Tools
 
+# Templates
+## UAT Test Strategy 
+
 
 
